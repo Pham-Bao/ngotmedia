@@ -1134,6 +1134,42 @@ export const danhSachAnh: AnhBoSuuTap[] = [
   },
   {
     "id": "nhom-tap-the-11",
+    "file": "/anh/nhom-tap-the/cao-dang-img9586.jpg",
+    "nho": "/anh-nho/nhom-tap-the/cao-dang-img9586.webp",
+    "vua": "/anh-vua/nhom-tap-the/cao-dang-img9586.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-12",
+    "file": "/anh/nhom-tap-the/cao-dang-rc00722.jpg",
+    "nho": "/anh-nho/nhom-tap-the/cao-dang-rc00722.webp",
+    "vua": "/anh-vua/nhom-tap-the/cao-dang-rc00722.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-13",
+    "file": "/anh/nhom-tap-the/cao-dang-rc00756.jpg",
+    "nho": "/anh-nho/nhom-tap-the/cao-dang-rc00756.webp",
+    "vua": "/anh-vua/nhom-tap-the/cao-dang-rc00756.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-14",
+    "file": "/anh/nhom-tap-the/cao-dang-rc00791.jpg",
+    "nho": "/anh-nho/nhom-tap-the/cao-dang-rc00791.webp",
+    "vua": "/anh-vua/nhom-tap-the/cao-dang-rc00791.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-15",
     "file": "/anh/nhom-tap-the/DSC00595.jpg",
     "nho": "/anh-nho/nhom-tap-the/DSC00595.webp",
     "vua": "/anh-vua/nhom-tap-the/DSC00595.webp",
@@ -1142,7 +1178,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "nhom-tap-the"
   },
   {
-    "id": "nhom-tap-the-12",
+    "id": "nhom-tap-the-16",
     "file": "/anh/nhom-tap-the/DSC01136.jpg",
     "nho": "/anh-nho/nhom-tap-the/DSC01136.webp",
     "vua": "/anh-vua/nhom-tap-the/DSC01136.webp",
@@ -1151,7 +1187,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "nhom-tap-the"
   },
   {
-    "id": "nhom-tap-the-13",
+    "id": "nhom-tap-the-17",
     "file": "/anh/nhom-tap-the/DSC04311.jpg",
     "nho": "/anh-nho/nhom-tap-the/DSC04311.webp",
     "vua": "/anh-vua/nhom-tap-the/DSC04311.webp",
@@ -1160,7 +1196,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "nhom-tap-the"
   },
   {
-    "id": "nhom-tap-the-14",
+    "id": "nhom-tap-the-18",
     "file": "/anh/nhom-tap-the/DSC04382.jpg",
     "nho": "/anh-nho/nhom-tap-the/DSC04382.webp",
     "vua": "/anh-vua/nhom-tap-the/DSC04382.webp",
@@ -1169,7 +1205,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "nhom-tap-the"
   },
   {
-    "id": "nhom-tap-the-15",
+    "id": "nhom-tap-the-19",
     "file": "/anh/nhom-tap-the/DSC04866.jpg",
     "nho": "/anh-nho/nhom-tap-the/DSC04866.webp",
     "vua": "/anh-vua/nhom-tap-the/DSC04866.webp",
@@ -1178,7 +1214,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "nhom-tap-the"
   },
   {
-    "id": "nhom-tap-the-16",
+    "id": "nhom-tap-the-20",
     "file": "/anh/nhom-tap-the/DSC05411.jpg",
     "nho": "/anh-nho/nhom-tap-the/DSC05411.webp",
     "vua": "/anh-vua/nhom-tap-the/DSC05411.webp",
@@ -1187,7 +1223,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "nhom-tap-the"
   },
   {
-    "id": "nhom-tap-the-17",
+    "id": "nhom-tap-the-21",
     "file": "/anh/nhom-tap-the/DSC09490.jpg",
     "nho": "/anh-nho/nhom-tap-the/DSC09490.webp",
     "vua": "/anh-vua/nhom-tap-the/DSC09490.webp",
@@ -1196,7 +1232,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "nhom-tap-the"
   },
   {
-    "id": "nhom-tap-the-18",
+    "id": "nhom-tap-the-22",
     "file": "/anh/nhom-tap-the/GCP_6093.jpg",
     "nho": "/anh-nho/nhom-tap-the/GCP_6093.webp",
     "vua": "/anh-vua/nhom-tap-the/GCP_6093.webp",
@@ -1205,7 +1241,106 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "nhom-tap-the"
   },
   {
-    "id": "nhom-tap-the-19",
+    "id": "nhom-tap-the-23",
+    "file": "/anh/nhom-tap-the/greenfield-01.jpg",
+    "nho": "/anh-nho/nhom-tap-the/greenfield-01.webp",
+    "vua": "/anh-vua/nhom-tap-the/greenfield-01.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-24",
+    "file": "/anh/nhom-tap-the/greenfield-04.jpg",
+    "nho": "/anh-nho/nhom-tap-the/greenfield-04.webp",
+    "vua": "/anh-vua/nhom-tap-the/greenfield-04.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-25",
+    "file": "/anh/nhom-tap-the/greenfield-06.jpg",
+    "nho": "/anh-nho/nhom-tap-the/greenfield-06.webp",
+    "vua": "/anh-vua/nhom-tap-the/greenfield-06.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-26",
+    "file": "/anh/nhom-tap-the/greenfield-07.jpg",
+    "nho": "/anh-nho/nhom-tap-the/greenfield-07.webp",
+    "vua": "/anh-vua/nhom-tap-the/greenfield-07.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-27",
+    "file": "/anh/nhom-tap-the/greenfield-10.jpg",
+    "nho": "/anh-nho/nhom-tap-the/greenfield-10.webp",
+    "vua": "/anh-vua/nhom-tap-the/greenfield-10.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-28",
+    "file": "/anh/nhom-tap-the/greenfield-12.jpg",
+    "nho": "/anh-nho/nhom-tap-the/greenfield-12.webp",
+    "vua": "/anh-vua/nhom-tap-the/greenfield-12.webp",
+    "rong": 720,
+    "cao": 480,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-29",
+    "file": "/anh/nhom-tap-the/greenfield-20.jpg",
+    "nho": "/anh-nho/nhom-tap-the/greenfield-20.webp",
+    "vua": "/anh-vua/nhom-tap-the/greenfield-20.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-30",
+    "file": "/anh/nhom-tap-the/greenfield-24.jpg",
+    "nho": "/anh-nho/nhom-tap-the/greenfield-24.webp",
+    "vua": "/anh-vua/nhom-tap-the/greenfield-24.webp",
+    "rong": 720,
+    "cao": 480,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-31",
+    "file": "/anh/nhom-tap-the/greenfield-25.jpg",
+    "nho": "/anh-nho/nhom-tap-the/greenfield-25.webp",
+    "vua": "/anh-vua/nhom-tap-the/greenfield-25.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-32",
+    "file": "/anh/nhom-tap-the/greenfield-26.jpg",
+    "nho": "/anh-nho/nhom-tap-the/greenfield-26.webp",
+    "vua": "/anh-vua/nhom-tap-the/greenfield-26.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-33",
+    "file": "/anh/nhom-tap-the/greenfield-27.jpg",
+    "nho": "/anh-nho/nhom-tap-the/greenfield-27.webp",
+    "vua": "/anh-vua/nhom-tap-the/greenfield-27.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-34",
     "file": "/anh/nhom-tap-the/HAN00114.jpg",
     "nho": "/anh-nho/nhom-tap-the/HAN00114.webp",
     "vua": "/anh-vua/nhom-tap-the/HAN00114.webp",
@@ -1214,7 +1349,97 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "nhom-tap-the"
   },
   {
-    "id": "nhom-tap-the-20",
+    "id": "nhom-tap-the-35",
+    "file": "/anh/nhom-tap-the/HAN01042.jpg",
+    "nho": "/anh-nho/nhom-tap-the/HAN01042.webp",
+    "vua": "/anh-vua/nhom-tap-the/HAN01042.webp",
+    "rong": 720,
+    "cao": 480,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-36",
+    "file": "/anh/nhom-tap-the/HAN01127.jpg",
+    "nho": "/anh-nho/nhom-tap-the/HAN01127.webp",
+    "vua": "/anh-vua/nhom-tap-the/HAN01127.webp",
+    "rong": 720,
+    "cao": 480,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-37",
+    "file": "/anh/nhom-tap-the/HAN01136.jpg",
+    "nho": "/anh-nho/nhom-tap-the/HAN01136.webp",
+    "vua": "/anh-vua/nhom-tap-the/HAN01136.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-38",
+    "file": "/anh/nhom-tap-the/HAN01208.jpg",
+    "nho": "/anh-nho/nhom-tap-the/HAN01208.webp",
+    "vua": "/anh-vua/nhom-tap-the/HAN01208.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-39",
+    "file": "/anh/nhom-tap-the/HAN01235.jpg",
+    "nho": "/anh-nho/nhom-tap-the/HAN01235.webp",
+    "vua": "/anh-vua/nhom-tap-the/HAN01235.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-40",
+    "file": "/anh/nhom-tap-the/HAN01244.jpg",
+    "nho": "/anh-nho/nhom-tap-the/HAN01244.webp",
+    "vua": "/anh-vua/nhom-tap-the/HAN01244.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-41",
+    "file": "/anh/nhom-tap-the/HAN01253.jpg",
+    "nho": "/anh-nho/nhom-tap-the/HAN01253.webp",
+    "vua": "/anh-vua/nhom-tap-the/HAN01253.webp",
+    "rong": 720,
+    "cao": 480,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-42",
+    "file": "/anh/nhom-tap-the/HAN01262.jpg",
+    "nho": "/anh-nho/nhom-tap-the/HAN01262.webp",
+    "vua": "/anh-vua/nhom-tap-the/HAN01262.webp",
+    "rong": 720,
+    "cao": 480,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-43",
+    "file": "/anh/nhom-tap-the/HAN01280.jpg",
+    "nho": "/anh-nho/nhom-tap-the/HAN01280.webp",
+    "vua": "/anh-vua/nhom-tap-the/HAN01280.webp",
+    "rong": 720,
+    "cao": 480,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-44",
+    "file": "/anh/nhom-tap-the/HAN01289.jpg",
+    "nho": "/anh-nho/nhom-tap-the/HAN01289.webp",
+    "vua": "/anh-vua/nhom-tap-the/HAN01289.webp",
+    "rong": 720,
+    "cao": 480,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-45",
     "file": "/anh/nhom-tap-the/HAN04226.jpg",
     "nho": "/anh-nho/nhom-tap-the/HAN04226.webp",
     "vua": "/anh-vua/nhom-tap-the/HAN04226.webp",
@@ -1223,7 +1448,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "nhom-tap-the"
   },
   {
-    "id": "nhom-tap-the-21",
+    "id": "nhom-tap-the-46",
     "file": "/anh/nhom-tap-the/HAN05108.jpg",
     "nho": "/anh-nho/nhom-tap-the/HAN05108.webp",
     "vua": "/anh-vua/nhom-tap-the/HAN05108.webp",
@@ -1232,7 +1457,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "nhom-tap-the"
   },
   {
-    "id": "nhom-tap-the-22",
+    "id": "nhom-tap-the-47",
     "file": "/anh/nhom-tap-the/IMG_5161.jpg",
     "nho": "/anh-nho/nhom-tap-the/IMG_5161.webp",
     "vua": "/anh-vua/nhom-tap-the/IMG_5161.webp",
@@ -1241,7 +1466,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "nhom-tap-the"
   },
   {
-    "id": "nhom-tap-the-23",
+    "id": "nhom-tap-the-48",
     "file": "/anh/nhom-tap-the/IMG_5235.jpg",
     "nho": "/anh-nho/nhom-tap-the/IMG_5235.webp",
     "vua": "/anh-vua/nhom-tap-the/IMG_5235.webp",
@@ -1250,7 +1475,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "nhom-tap-the"
   },
   {
-    "id": "nhom-tap-the-24",
+    "id": "nhom-tap-the-49",
     "file": "/anh/nhom-tap-the/KML08994.jpg",
     "nho": "/anh-nho/nhom-tap-the/KML08994.webp",
     "vua": "/anh-vua/nhom-tap-the/KML08994.webp",
@@ -1259,7 +1484,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "nhom-tap-the"
   },
   {
-    "id": "nhom-tap-the-25",
+    "id": "nhom-tap-the-50",
     "file": "/anh/nhom-tap-the/LINH1349.jpg",
     "nho": "/anh-nho/nhom-tap-the/LINH1349.webp",
     "vua": "/anh-vua/nhom-tap-the/LINH1349.webp",
@@ -1268,7 +1493,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "nhom-tap-the"
   },
   {
-    "id": "nhom-tap-the-26",
+    "id": "nhom-tap-the-51",
     "file": "/anh/nhom-tap-the/LINH1539.jpg",
     "nho": "/anh-nho/nhom-tap-the/LINH1539.webp",
     "vua": "/anh-vua/nhom-tap-the/LINH1539.webp",
@@ -1277,7 +1502,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "nhom-tap-the"
   },
   {
-    "id": "nhom-tap-the-27",
+    "id": "nhom-tap-the-52",
     "file": "/anh/nhom-tap-the/NCM_0778.jpg",
     "nho": "/anh-nho/nhom-tap-the/NCM_0778.webp",
     "vua": "/anh-vua/nhom-tap-the/NCM_0778.webp",
@@ -1286,7 +1511,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "nhom-tap-the"
   },
   {
-    "id": "nhom-tap-the-28",
+    "id": "nhom-tap-the-53",
     "file": "/anh/nhom-tap-the/NCM_6067.jpg",
     "nho": "/anh-nho/nhom-tap-the/NCM_6067.webp",
     "vua": "/anh-vua/nhom-tap-the/NCM_6067.webp",
@@ -1295,7 +1520,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "nhom-tap-the"
   },
   {
-    "id": "nhom-tap-the-29",
+    "id": "nhom-tap-the-54",
     "file": "/anh/nhom-tap-the/NCM_6101.jpg",
     "nho": "/anh-nho/nhom-tap-the/NCM_6101.webp",
     "vua": "/anh-vua/nhom-tap-the/NCM_6101.webp",
@@ -1304,7 +1529,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "nhom-tap-the"
   },
   {
-    "id": "nhom-tap-the-30",
+    "id": "nhom-tap-the-55",
     "file": "/anh/nhom-tap-the/NCM_9566.jpg",
     "nho": "/anh-nho/nhom-tap-the/NCM_9566.webp",
     "vua": "/anh-vua/nhom-tap-the/NCM_9566.webp",
@@ -1313,7 +1538,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "nhom-tap-the"
   },
   {
-    "id": "nhom-tap-the-31",
+    "id": "nhom-tap-the-56",
     "file": "/anh/nhom-tap-the/NTQ_6152.jpg",
     "nho": "/anh-nho/nhom-tap-the/NTQ_6152.webp",
     "vua": "/anh-vua/nhom-tap-the/NTQ_6152.webp",
@@ -1322,7 +1547,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "nhom-tap-the"
   },
   {
-    "id": "nhom-tap-the-32",
+    "id": "nhom-tap-the-57",
     "file": "/anh/nhom-tap-the/NTQ_6803.jpg",
     "nho": "/anh-nho/nhom-tap-the/NTQ_6803.webp",
     "vua": "/anh-vua/nhom-tap-the/NTQ_6803.webp",
@@ -1331,7 +1556,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "nhom-tap-the"
   },
   {
-    "id": "nhom-tap-the-33",
+    "id": "nhom-tap-the-58",
     "file": "/anh/nhom-tap-the/NTQ_7042.jpg",
     "nho": "/anh-nho/nhom-tap-the/NTQ_7042.webp",
     "vua": "/anh-vua/nhom-tap-the/NTQ_7042.webp",
@@ -1340,7 +1565,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "nhom-tap-the"
   },
   {
-    "id": "nhom-tap-the-34",
+    "id": "nhom-tap-the-59",
     "file": "/anh/nhom-tap-the/NVP02533.jpg",
     "nho": "/anh-nho/nhom-tap-the/NVP02533.webp",
     "vua": "/anh-vua/nhom-tap-the/NVP02533.webp",
@@ -1349,7 +1574,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "nhom-tap-the"
   },
   {
-    "id": "nhom-tap-the-35",
+    "id": "nhom-tap-the-60",
     "file": "/anh/nhom-tap-the/SEN_7564.jpg",
     "nho": "/anh-nho/nhom-tap-the/SEN_7564.webp",
     "vua": "/anh-vua/nhom-tap-the/SEN_7564.webp",
@@ -1358,7 +1583,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "nhom-tap-the"
   },
   {
-    "id": "nhom-tap-the-36",
+    "id": "nhom-tap-the-61",
     "file": "/anh/nhom-tap-the/SEN_7617.jpg",
     "nho": "/anh-nho/nhom-tap-the/SEN_7617.webp",
     "vua": "/anh-vua/nhom-tap-the/SEN_7617.webp",
@@ -1367,7 +1592,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "nhom-tap-the"
   },
   {
-    "id": "nhom-tap-the-37",
+    "id": "nhom-tap-the-62",
     "file": "/anh/nhom-tap-the/TAH00257.jpg",
     "nho": "/anh-nho/nhom-tap-the/TAH00257.webp",
     "vua": "/anh-vua/nhom-tap-the/TAH00257.webp",
@@ -1376,7 +1601,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "nhom-tap-the"
   },
   {
-    "id": "nhom-tap-the-38",
+    "id": "nhom-tap-the-63",
     "file": "/anh/nhom-tap-the/TAH00423.jpg",
     "nho": "/anh-nho/nhom-tap-the/TAH00423.webp",
     "vua": "/anh-vua/nhom-tap-the/TAH00423.webp",
@@ -1385,7 +1610,250 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "nhom-tap-the"
   },
   {
-    "id": "nhom-tap-the-39",
+    "id": "nhom-tap-the-64",
+    "file": "/anh/nhom-tap-the/viet-duc-07.jpg",
+    "nho": "/anh-nho/nhom-tap-the/viet-duc-07.webp",
+    "vua": "/anh-vua/nhom-tap-the/viet-duc-07.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-65",
+    "file": "/anh/nhom-tap-the/viet-duc-13.jpg",
+    "nho": "/anh-nho/nhom-tap-the/viet-duc-13.webp",
+    "vua": "/anh-vua/nhom-tap-the/viet-duc-13.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-66",
+    "file": "/anh/nhom-tap-the/viet-duc-14.jpg",
+    "nho": "/anh-nho/nhom-tap-the/viet-duc-14.webp",
+    "vua": "/anh-vua/nhom-tap-the/viet-duc-14.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-67",
+    "file": "/anh/nhom-tap-the/viet-duc-15.jpg",
+    "nho": "/anh-nho/nhom-tap-the/viet-duc-15.webp",
+    "vua": "/anh-vua/nhom-tap-the/viet-duc-15.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-68",
+    "file": "/anh/nhom-tap-the/viet-duc-16.jpg",
+    "nho": "/anh-nho/nhom-tap-the/viet-duc-16.webp",
+    "vua": "/anh-vua/nhom-tap-the/viet-duc-16.webp",
+    "rong": 720,
+    "cao": 480,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-69",
+    "file": "/anh/nhom-tap-the/viet-duc-17.jpg",
+    "nho": "/anh-nho/nhom-tap-the/viet-duc-17.webp",
+    "vua": "/anh-vua/nhom-tap-the/viet-duc-17.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-70",
+    "file": "/anh/nhom-tap-the/viet-duc-18.jpg",
+    "nho": "/anh-nho/nhom-tap-the/viet-duc-18.webp",
+    "vua": "/anh-vua/nhom-tap-the/viet-duc-18.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-71",
+    "file": "/anh/nhom-tap-the/viet-duc-19.jpg",
+    "nho": "/anh-nho/nhom-tap-the/viet-duc-19.webp",
+    "vua": "/anh-vua/nhom-tap-the/viet-duc-19.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-72",
+    "file": "/anh/nhom-tap-the/viet-duc-20.jpg",
+    "nho": "/anh-nho/nhom-tap-the/viet-duc-20.webp",
+    "vua": "/anh-vua/nhom-tap-the/viet-duc-20.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-73",
+    "file": "/anh/nhom-tap-the/viet-duc-21.jpg",
+    "nho": "/anh-nho/nhom-tap-the/viet-duc-21.webp",
+    "vua": "/anh-vua/nhom-tap-the/viet-duc-21.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-74",
+    "file": "/anh/nhom-tap-the/viet-duc-quyet-01.jpg",
+    "nho": "/anh-nho/nhom-tap-the/viet-duc-quyet-01.webp",
+    "vua": "/anh-vua/nhom-tap-the/viet-duc-quyet-01.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-75",
+    "file": "/anh/nhom-tap-the/viet-nam-ba-lan-02.jpg",
+    "nho": "/anh-nho/nhom-tap-the/viet-nam-ba-lan-02.webp",
+    "vua": "/anh-vua/nhom-tap-the/viet-nam-ba-lan-02.webp",
+    "rong": 720,
+    "cao": 480,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-76",
+    "file": "/anh/nhom-tap-the/viet-nam-ba-lan-04.jpg",
+    "nho": "/anh-nho/nhom-tap-the/viet-nam-ba-lan-04.webp",
+    "vua": "/anh-vua/nhom-tap-the/viet-nam-ba-lan-04.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-77",
+    "file": "/anh/nhom-tap-the/viet-nam-ba-lan-05.jpg",
+    "nho": "/anh-nho/nhom-tap-the/viet-nam-ba-lan-05.webp",
+    "vua": "/anh-vua/nhom-tap-the/viet-nam-ba-lan-05.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-78",
+    "file": "/anh/nhom-tap-the/viet-nam-ba-lan-06.jpg",
+    "nho": "/anh-nho/nhom-tap-the/viet-nam-ba-lan-06.webp",
+    "vua": "/anh-vua/nhom-tap-the/viet-nam-ba-lan-06.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-79",
+    "file": "/anh/nhom-tap-the/viet-nam-ba-lan-11.jpg",
+    "nho": "/anh-nho/nhom-tap-the/viet-nam-ba-lan-11.webp",
+    "vua": "/anh-vua/nhom-tap-the/viet-nam-ba-lan-11.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-80",
+    "file": "/anh/nhom-tap-the/viet-nam-ba-lan-12.jpg",
+    "nho": "/anh-nho/nhom-tap-the/viet-nam-ba-lan-12.webp",
+    "vua": "/anh-vua/nhom-tap-the/viet-nam-ba-lan-12.webp",
+    "rong": 720,
+    "cao": 480,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-81",
+    "file": "/anh/nhom-tap-the/viet-nam-ba-lan-18.jpg",
+    "nho": "/anh-nho/nhom-tap-the/viet-nam-ba-lan-18.webp",
+    "vua": "/anh-vua/nhom-tap-the/viet-nam-ba-lan-18.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-82",
+    "file": "/anh/nhom-tap-the/viet-nam-ba-lan-21.jpg",
+    "nho": "/anh-nho/nhom-tap-the/viet-nam-ba-lan-21.webp",
+    "vua": "/anh-vua/nhom-tap-the/viet-nam-ba-lan-21.webp",
+    "rong": 720,
+    "cao": 720,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-83",
+    "file": "/anh/nhom-tap-the/viet-nam-ba-lan-24.jpg",
+    "nho": "/anh-nho/nhom-tap-the/viet-nam-ba-lan-24.webp",
+    "vua": "/anh-vua/nhom-tap-the/viet-nam-ba-lan-24.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-84",
+    "file": "/anh/nhom-tap-the/viet-nam-ba-lan-26.jpg",
+    "nho": "/anh-nho/nhom-tap-the/viet-nam-ba-lan-26.webp",
+    "vua": "/anh-vua/nhom-tap-the/viet-nam-ba-lan-26.webp",
+    "rong": 720,
+    "cao": 720,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-85",
+    "file": "/anh/nhom-tap-the/viet-nam-ba-lan-27.jpg",
+    "nho": "/anh-nho/nhom-tap-the/viet-nam-ba-lan-27.webp",
+    "vua": "/anh-vua/nhom-tap-the/viet-nam-ba-lan-27.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-86",
+    "file": "/anh/nhom-tap-the/viet-nam-ba-lan-29.jpg",
+    "nho": "/anh-nho/nhom-tap-the/viet-nam-ba-lan-29.webp",
+    "vua": "/anh-vua/nhom-tap-the/viet-nam-ba-lan-29.webp",
+    "rong": 720,
+    "cao": 480,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-87",
+    "file": "/anh/nhom-tap-the/viet-nam-ba-lan-30.jpg",
+    "nho": "/anh-nho/nhom-tap-the/viet-nam-ba-lan-30.webp",
+    "vua": "/anh-vua/nhom-tap-the/viet-nam-ba-lan-30.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-88",
+    "file": "/anh/nhom-tap-the/viet-nam-ba-lan-them-02.jpg",
+    "nho": "/anh-nho/nhom-tap-the/viet-nam-ba-lan-them-02.webp",
+    "vua": "/anh-vua/nhom-tap-the/viet-nam-ba-lan-them-02.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-89",
+    "file": "/anh/nhom-tap-the/viet-nam-ba-lan-them-b2.jpg",
+    "nho": "/anh-nho/nhom-tap-the/viet-nam-ba-lan-them-b2.webp",
+    "vua": "/anh-vua/nhom-tap-the/viet-nam-ba-lan-them-b2.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-90",
+    "file": "/anh/nhom-tap-the/viet-nam-ba-lan-them-b3.jpg",
+    "nho": "/anh-nho/nhom-tap-the/viet-nam-ba-lan-them-b3.webp",
+    "vua": "/anh-vua/nhom-tap-the/viet-nam-ba-lan-them-b3.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "nhom-tap-the"
+  },
+  {
+    "id": "nhom-tap-the-91",
     "file": "/anh/nhom-tap-the/XU_07299.jpg",
     "nho": "/anh-nho/nhom-tap-the/XU_07299.webp",
     "vua": "/anh-vua/nhom-tap-the/XU_07299.webp",
@@ -1485,6 +1953,213 @@ export const danhSachAnh: AnhBoSuuTap[] = [
   },
   {
     "id": "thanh-xuan-11",
+    "file": "/anh/thanh-xuan/cao-dang-img9670.jpg",
+    "nho": "/anh-nho/thanh-xuan/cao-dang-img9670.webp",
+    "vua": "/anh-vua/thanh-xuan/cao-dang-img9670.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-12",
+    "file": "/anh/thanh-xuan/cao-dang-img9899.jpg",
+    "nho": "/anh-nho/thanh-xuan/cao-dang-img9899.webp",
+    "vua": "/anh-vua/thanh-xuan/cao-dang-img9899.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-13",
+    "file": "/anh/thanh-xuan/cao-dang-img9901.jpg",
+    "nho": "/anh-nho/thanh-xuan/cao-dang-img9901.webp",
+    "vua": "/anh-vua/thanh-xuan/cao-dang-img9901.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-14",
+    "file": "/anh/thanh-xuan/cao-dang-img9924.jpg",
+    "nho": "/anh-nho/thanh-xuan/cao-dang-img9924.webp",
+    "vua": "/anh-vua/thanh-xuan/cao-dang-img9924.webp",
+    "rong": 720,
+    "cao": 404,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-15",
+    "file": "/anh/thanh-xuan/cao-dang-img9945.jpg",
+    "nho": "/anh-nho/thanh-xuan/cao-dang-img9945.webp",
+    "vua": "/anh-vua/thanh-xuan/cao-dang-img9945.webp",
+    "rong": 720,
+    "cao": 404,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-16",
+    "file": "/anh/thanh-xuan/cao-dang-img9950.jpg",
+    "nho": "/anh-nho/thanh-xuan/cao-dang-img9950.webp",
+    "vua": "/anh-vua/thanh-xuan/cao-dang-img9950.webp",
+    "rong": 720,
+    "cao": 404,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-17",
+    "file": "/anh/thanh-xuan/cao-dang-rc00728.jpg",
+    "nho": "/anh-nho/thanh-xuan/cao-dang-rc00728.webp",
+    "vua": "/anh-vua/thanh-xuan/cao-dang-rc00728.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-18",
+    "file": "/anh/thanh-xuan/cao-dang-rc00740.jpg",
+    "nho": "/anh-nho/thanh-xuan/cao-dang-rc00740.webp",
+    "vua": "/anh-vua/thanh-xuan/cao-dang-rc00740.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-19",
+    "file": "/anh/thanh-xuan/cao-dang-rc00802.jpg",
+    "nho": "/anh-nho/thanh-xuan/cao-dang-rc00802.webp",
+    "vua": "/anh-vua/thanh-xuan/cao-dang-rc00802.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-20",
+    "file": "/anh/thanh-xuan/cao-dang-rc00807.jpg",
+    "nho": "/anh-nho/thanh-xuan/cao-dang-rc00807.webp",
+    "vua": "/anh-vua/thanh-xuan/cao-dang-rc00807.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-21",
+    "file": "/anh/thanh-xuan/cao-dang-rc00810.jpg",
+    "nho": "/anh-nho/thanh-xuan/cao-dang-rc00810.webp",
+    "vua": "/anh-vua/thanh-xuan/cao-dang-rc00810.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-22",
+    "file": "/anh/thanh-xuan/cao-dang-rc00826.jpg",
+    "nho": "/anh-nho/thanh-xuan/cao-dang-rc00826.webp",
+    "vua": "/anh-vua/thanh-xuan/cao-dang-rc00826.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-23",
+    "file": "/anh/thanh-xuan/cao-dang-rc00840.jpg",
+    "nho": "/anh-nho/thanh-xuan/cao-dang-rc00840.webp",
+    "vua": "/anh-vua/thanh-xuan/cao-dang-rc00840.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-24",
+    "file": "/anh/thanh-xuan/cao-dang-rc00864.jpg",
+    "nho": "/anh-nho/thanh-xuan/cao-dang-rc00864.webp",
+    "vua": "/anh-vua/thanh-xuan/cao-dang-rc00864.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-25",
+    "file": "/anh/thanh-xuan/cao-dang-rc00876.jpg",
+    "nho": "/anh-nho/thanh-xuan/cao-dang-rc00876.webp",
+    "vua": "/anh-vua/thanh-xuan/cao-dang-rc00876.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-26",
+    "file": "/anh/thanh-xuan/cao-dang-rc00893.jpg",
+    "nho": "/anh-nho/thanh-xuan/cao-dang-rc00893.webp",
+    "vua": "/anh-vua/thanh-xuan/cao-dang-rc00893.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-27",
+    "file": "/anh/thanh-xuan/cao-dang-rc00896.jpg",
+    "nho": "/anh-nho/thanh-xuan/cao-dang-rc00896.webp",
+    "vua": "/anh-vua/thanh-xuan/cao-dang-rc00896.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-28",
+    "file": "/anh/thanh-xuan/cao-dang-rc00902.jpg",
+    "nho": "/anh-nho/thanh-xuan/cao-dang-rc00902.webp",
+    "vua": "/anh-vua/thanh-xuan/cao-dang-rc00902.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-29",
+    "file": "/anh/thanh-xuan/cao-dang-rc00909.jpg",
+    "nho": "/anh-nho/thanh-xuan/cao-dang-rc00909.webp",
+    "vua": "/anh-vua/thanh-xuan/cao-dang-rc00909.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-30",
+    "file": "/anh/thanh-xuan/cao-dang-rc00935.jpg",
+    "nho": "/anh-nho/thanh-xuan/cao-dang-rc00935.webp",
+    "vua": "/anh-vua/thanh-xuan/cao-dang-rc00935.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-31",
+    "file": "/anh/thanh-xuan/cao-dang-rc00992.jpg",
+    "nho": "/anh-nho/thanh-xuan/cao-dang-rc00992.webp",
+    "vua": "/anh-vua/thanh-xuan/cao-dang-rc00992.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-32",
+    "file": "/anh/thanh-xuan/cao-dang-rc00993.jpg",
+    "nho": "/anh-nho/thanh-xuan/cao-dang-rc00993.webp",
+    "vua": "/anh-vua/thanh-xuan/cao-dang-rc00993.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-33",
+    "file": "/anh/thanh-xuan/cao-dang-rc00994.jpg",
+    "nho": "/anh-nho/thanh-xuan/cao-dang-rc00994.webp",
+    "vua": "/anh-vua/thanh-xuan/cao-dang-rc00994.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-34",
     "file": "/anh/thanh-xuan/DSC00650.jpg",
     "nho": "/anh-nho/thanh-xuan/DSC00650.webp",
     "vua": "/anh-vua/thanh-xuan/DSC00650.webp",
@@ -1493,7 +2168,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "thanh-xuan"
   },
   {
-    "id": "thanh-xuan-12",
+    "id": "thanh-xuan-35",
     "file": "/anh/thanh-xuan/DSC01136.jpg",
     "nho": "/anh-nho/thanh-xuan/DSC01136.webp",
     "vua": "/anh-vua/thanh-xuan/DSC01136.webp",
@@ -1502,7 +2177,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "thanh-xuan"
   },
   {
-    "id": "thanh-xuan-13",
+    "id": "thanh-xuan-36",
     "file": "/anh/thanh-xuan/DSC04866.jpg",
     "nho": "/anh-nho/thanh-xuan/DSC04866.webp",
     "vua": "/anh-vua/thanh-xuan/DSC04866.webp",
@@ -1511,7 +2186,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "thanh-xuan"
   },
   {
-    "id": "thanh-xuan-14",
+    "id": "thanh-xuan-37",
     "file": "/anh/thanh-xuan/DSC05411.jpg",
     "nho": "/anh-nho/thanh-xuan/DSC05411.webp",
     "vua": "/anh-vua/thanh-xuan/DSC05411.webp",
@@ -1520,7 +2195,313 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "thanh-xuan"
   },
   {
-    "id": "thanh-xuan-15",
+    "id": "thanh-xuan-38",
+    "file": "/anh/thanh-xuan/greenfield-02.jpg",
+    "nho": "/anh-nho/thanh-xuan/greenfield-02.webp",
+    "vua": "/anh-vua/thanh-xuan/greenfield-02.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-39",
+    "file": "/anh/thanh-xuan/greenfield-03.jpg",
+    "nho": "/anh-nho/thanh-xuan/greenfield-03.webp",
+    "vua": "/anh-vua/thanh-xuan/greenfield-03.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-40",
+    "file": "/anh/thanh-xuan/greenfield-05.jpg",
+    "nho": "/anh-nho/thanh-xuan/greenfield-05.webp",
+    "vua": "/anh-vua/thanh-xuan/greenfield-05.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-41",
+    "file": "/anh/thanh-xuan/greenfield-08.jpg",
+    "nho": "/anh-nho/thanh-xuan/greenfield-08.webp",
+    "vua": "/anh-vua/thanh-xuan/greenfield-08.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-42",
+    "file": "/anh/thanh-xuan/greenfield-09.jpg",
+    "nho": "/anh-nho/thanh-xuan/greenfield-09.webp",
+    "vua": "/anh-vua/thanh-xuan/greenfield-09.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-43",
+    "file": "/anh/thanh-xuan/greenfield-11.jpg",
+    "nho": "/anh-nho/thanh-xuan/greenfield-11.webp",
+    "vua": "/anh-vua/thanh-xuan/greenfield-11.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-44",
+    "file": "/anh/thanh-xuan/greenfield-13.jpg",
+    "nho": "/anh-nho/thanh-xuan/greenfield-13.webp",
+    "vua": "/anh-vua/thanh-xuan/greenfield-13.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-45",
+    "file": "/anh/thanh-xuan/greenfield-14.jpg",
+    "nho": "/anh-nho/thanh-xuan/greenfield-14.webp",
+    "vua": "/anh-vua/thanh-xuan/greenfield-14.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-46",
+    "file": "/anh/thanh-xuan/greenfield-15.jpg",
+    "nho": "/anh-nho/thanh-xuan/greenfield-15.webp",
+    "vua": "/anh-vua/thanh-xuan/greenfield-15.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-47",
+    "file": "/anh/thanh-xuan/greenfield-16.jpg",
+    "nho": "/anh-nho/thanh-xuan/greenfield-16.webp",
+    "vua": "/anh-vua/thanh-xuan/greenfield-16.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-48",
+    "file": "/anh/thanh-xuan/greenfield-17.jpg",
+    "nho": "/anh-nho/thanh-xuan/greenfield-17.webp",
+    "vua": "/anh-vua/thanh-xuan/greenfield-17.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-49",
+    "file": "/anh/thanh-xuan/greenfield-18.jpg",
+    "nho": "/anh-nho/thanh-xuan/greenfield-18.webp",
+    "vua": "/anh-vua/thanh-xuan/greenfield-18.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-50",
+    "file": "/anh/thanh-xuan/greenfield-19.jpg",
+    "nho": "/anh-nho/thanh-xuan/greenfield-19.webp",
+    "vua": "/anh-vua/thanh-xuan/greenfield-19.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-51",
+    "file": "/anh/thanh-xuan/greenfield-21.jpg",
+    "nho": "/anh-nho/thanh-xuan/greenfield-21.webp",
+    "vua": "/anh-vua/thanh-xuan/greenfield-21.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-52",
+    "file": "/anh/thanh-xuan/greenfield-22.jpg",
+    "nho": "/anh-nho/thanh-xuan/greenfield-22.webp",
+    "vua": "/anh-vua/thanh-xuan/greenfield-22.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-53",
+    "file": "/anh/thanh-xuan/greenfield-23.jpg",
+    "nho": "/anh-nho/thanh-xuan/greenfield-23.webp",
+    "vua": "/anh-vua/thanh-xuan/greenfield-23.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-54",
+    "file": "/anh/thanh-xuan/greenfield-28.jpg",
+    "nho": "/anh-nho/thanh-xuan/greenfield-28.webp",
+    "vua": "/anh-vua/thanh-xuan/greenfield-28.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-55",
+    "file": "/anh/thanh-xuan/HAN01058.jpg",
+    "nho": "/anh-nho/thanh-xuan/HAN01058.webp",
+    "vua": "/anh-vua/thanh-xuan/HAN01058.webp",
+    "rong": 720,
+    "cao": 480,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-56",
+    "file": "/anh/thanh-xuan/HAN01066.jpg",
+    "nho": "/anh-nho/thanh-xuan/HAN01066.webp",
+    "vua": "/anh-vua/thanh-xuan/HAN01066.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-57",
+    "file": "/anh/thanh-xuan/HAN01074.jpg",
+    "nho": "/anh-nho/thanh-xuan/HAN01074.webp",
+    "vua": "/anh-vua/thanh-xuan/HAN01074.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-58",
+    "file": "/anh/thanh-xuan/HAN01082.jpg",
+    "nho": "/anh-nho/thanh-xuan/HAN01082.webp",
+    "vua": "/anh-vua/thanh-xuan/HAN01082.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-59",
+    "file": "/anh/thanh-xuan/HAN01090.jpg",
+    "nho": "/anh-nho/thanh-xuan/HAN01090.webp",
+    "vua": "/anh-vua/thanh-xuan/HAN01090.webp",
+    "rong": 720,
+    "cao": 480,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-60",
+    "file": "/anh/thanh-xuan/HAN01098.jpg",
+    "nho": "/anh-nho/thanh-xuan/HAN01098.webp",
+    "vua": "/anh-vua/thanh-xuan/HAN01098.webp",
+    "rong": 720,
+    "cao": 480,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-61",
+    "file": "/anh/thanh-xuan/HAN01109.jpg",
+    "nho": "/anh-nho/thanh-xuan/HAN01109.webp",
+    "vua": "/anh-vua/thanh-xuan/HAN01109.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-62",
+    "file": "/anh/thanh-xuan/HAN01145.jpg",
+    "nho": "/anh-nho/thanh-xuan/HAN01145.webp",
+    "vua": "/anh-vua/thanh-xuan/HAN01145.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-63",
+    "file": "/anh/thanh-xuan/HAN01154.jpg",
+    "nho": "/anh-nho/thanh-xuan/HAN01154.webp",
+    "vua": "/anh-vua/thanh-xuan/HAN01154.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-64",
+    "file": "/anh/thanh-xuan/HAN01163.jpg",
+    "nho": "/anh-nho/thanh-xuan/HAN01163.webp",
+    "vua": "/anh-vua/thanh-xuan/HAN01163.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-65",
+    "file": "/anh/thanh-xuan/HAN01172.jpg",
+    "nho": "/anh-nho/thanh-xuan/HAN01172.webp",
+    "vua": "/anh-vua/thanh-xuan/HAN01172.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-66",
+    "file": "/anh/thanh-xuan/HAN01181.jpg",
+    "nho": "/anh-nho/thanh-xuan/HAN01181.webp",
+    "vua": "/anh-vua/thanh-xuan/HAN01181.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-67",
+    "file": "/anh/thanh-xuan/HAN01190.jpg",
+    "nho": "/anh-nho/thanh-xuan/HAN01190.webp",
+    "vua": "/anh-vua/thanh-xuan/HAN01190.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-68",
+    "file": "/anh/thanh-xuan/HAN01199.jpg",
+    "nho": "/anh-nho/thanh-xuan/HAN01199.webp",
+    "vua": "/anh-vua/thanh-xuan/HAN01199.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-69",
+    "file": "/anh/thanh-xuan/HAN01226.jpg",
+    "nho": "/anh-nho/thanh-xuan/HAN01226.webp",
+    "vua": "/anh-vua/thanh-xuan/HAN01226.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-70",
+    "file": "/anh/thanh-xuan/HAN01298.jpg",
+    "nho": "/anh-nho/thanh-xuan/HAN01298.webp",
+    "vua": "/anh-vua/thanh-xuan/HAN01298.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-71",
+    "file": "/anh/thanh-xuan/HAN01307.jpg",
+    "nho": "/anh-nho/thanh-xuan/HAN01307.webp",
+    "vua": "/anh-vua/thanh-xuan/HAN01307.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-72",
     "file": "/anh/thanh-xuan/HAN04226.jpg",
     "nho": "/anh-nho/thanh-xuan/HAN04226.webp",
     "vua": "/anh-vua/thanh-xuan/HAN04226.webp",
@@ -1529,7 +2510,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "thanh-xuan"
   },
   {
-    "id": "thanh-xuan-16",
+    "id": "thanh-xuan-73",
     "file": "/anh/thanh-xuan/HAN08709.jpg",
     "nho": "/anh-nho/thanh-xuan/HAN08709.webp",
     "vua": "/anh-vua/thanh-xuan/HAN08709.webp",
@@ -1538,7 +2519,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "thanh-xuan"
   },
   {
-    "id": "thanh-xuan-17",
+    "id": "thanh-xuan-74",
     "file": "/anh/thanh-xuan/HAN08761.jpg",
     "nho": "/anh-nho/thanh-xuan/HAN08761.webp",
     "vua": "/anh-vua/thanh-xuan/HAN08761.webp",
@@ -1547,7 +2528,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "thanh-xuan"
   },
   {
-    "id": "thanh-xuan-18",
+    "id": "thanh-xuan-75",
     "file": "/anh/thanh-xuan/HAN08824.jpg",
     "nho": "/anh-nho/thanh-xuan/HAN08824.webp",
     "vua": "/anh-vua/thanh-xuan/HAN08824.webp",
@@ -1556,7 +2537,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "thanh-xuan"
   },
   {
-    "id": "thanh-xuan-19",
+    "id": "thanh-xuan-76",
     "file": "/anh/thanh-xuan/HAN08884.jpg",
     "nho": "/anh-nho/thanh-xuan/HAN08884.webp",
     "vua": "/anh-vua/thanh-xuan/HAN08884.webp",
@@ -1565,7 +2546,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "thanh-xuan"
   },
   {
-    "id": "thanh-xuan-20",
+    "id": "thanh-xuan-77",
     "file": "/anh/thanh-xuan/IMG_5235.jpg",
     "nho": "/anh-nho/thanh-xuan/IMG_5235.webp",
     "vua": "/anh-vua/thanh-xuan/IMG_5235.webp",
@@ -1574,7 +2555,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "thanh-xuan"
   },
   {
-    "id": "thanh-xuan-21",
+    "id": "thanh-xuan-78",
     "file": "/anh/thanh-xuan/IMG_5366.jpg",
     "nho": "/anh-nho/thanh-xuan/IMG_5366.webp",
     "vua": "/anh-vua/thanh-xuan/IMG_5366.webp",
@@ -1583,7 +2564,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "thanh-xuan"
   },
   {
-    "id": "thanh-xuan-22",
+    "id": "thanh-xuan-79",
     "file": "/anh/thanh-xuan/MUN_6300.jpg",
     "nho": "/anh-nho/thanh-xuan/MUN_6300.webp",
     "vua": "/anh-vua/thanh-xuan/MUN_6300.webp",
@@ -1592,7 +2573,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "thanh-xuan"
   },
   {
-    "id": "thanh-xuan-23",
+    "id": "thanh-xuan-80",
     "file": "/anh/thanh-xuan/NCM_6067.jpg",
     "nho": "/anh-nho/thanh-xuan/NCM_6067.webp",
     "vua": "/anh-vua/thanh-xuan/NCM_6067.webp",
@@ -1601,7 +2582,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "thanh-xuan"
   },
   {
-    "id": "thanh-xuan-24",
+    "id": "thanh-xuan-81",
     "file": "/anh/thanh-xuan/NCM_6101.jpg",
     "nho": "/anh-nho/thanh-xuan/NCM_6101.webp",
     "vua": "/anh-vua/thanh-xuan/NCM_6101.webp",
@@ -1610,7 +2591,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "thanh-xuan"
   },
   {
-    "id": "thanh-xuan-25",
+    "id": "thanh-xuan-82",
     "file": "/anh/thanh-xuan/NCM_9566.jpg",
     "nho": "/anh-nho/thanh-xuan/NCM_9566.webp",
     "vua": "/anh-vua/thanh-xuan/NCM_9566.webp",
@@ -1619,7 +2600,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "thanh-xuan"
   },
   {
-    "id": "thanh-xuan-26",
+    "id": "thanh-xuan-83",
     "file": "/anh/thanh-xuan/NTQ_6803.jpg",
     "nho": "/anh-nho/thanh-xuan/NTQ_6803.webp",
     "vua": "/anh-vua/thanh-xuan/NTQ_6803.webp",
@@ -1628,7 +2609,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "thanh-xuan"
   },
   {
-    "id": "thanh-xuan-27",
+    "id": "thanh-xuan-84",
     "file": "/anh/thanh-xuan/NTQ_7096.jpg",
     "nho": "/anh-nho/thanh-xuan/NTQ_7096.webp",
     "vua": "/anh-vua/thanh-xuan/NTQ_7096.webp",
@@ -1637,7 +2618,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "thanh-xuan"
   },
   {
-    "id": "thanh-xuan-28",
+    "id": "thanh-xuan-85",
     "file": "/anh/thanh-xuan/NTQ05165.jpg",
     "nho": "/anh-nho/thanh-xuan/NTQ05165.webp",
     "vua": "/anh-vua/thanh-xuan/NTQ05165.webp",
@@ -1646,7 +2627,7 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "thanh-xuan"
   },
   {
-    "id": "thanh-xuan-29",
+    "id": "thanh-xuan-86",
     "file": "/anh/thanh-xuan/SEN_7564.jpg",
     "nho": "/anh-nho/thanh-xuan/SEN_7564.webp",
     "vua": "/anh-vua/thanh-xuan/SEN_7564.webp",
@@ -1655,12 +2636,651 @@ export const danhSachAnh: AnhBoSuuTap[] = [
     "nhom": "thanh-xuan"
   },
   {
-    "id": "thanh-xuan-30",
+    "id": "thanh-xuan-87",
     "file": "/anh/thanh-xuan/TAH09345.jpg",
     "nho": "/anh-nho/thanh-xuan/TAH09345.webp",
     "vua": "/anh-vua/thanh-xuan/TAH09345.webp",
     "rong": 720,
     "cao": 480,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-88",
+    "file": "/anh/thanh-xuan/viet-duc-01.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-01.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-01.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-89",
+    "file": "/anh/thanh-xuan/viet-duc-02.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-02.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-02.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-90",
+    "file": "/anh/thanh-xuan/viet-duc-03.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-03.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-03.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-91",
+    "file": "/anh/thanh-xuan/viet-duc-04.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-04.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-04.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-92",
+    "file": "/anh/thanh-xuan/viet-duc-05.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-05.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-05.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-93",
+    "file": "/anh/thanh-xuan/viet-duc-06.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-06.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-06.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-94",
+    "file": "/anh/thanh-xuan/viet-duc-08.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-08.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-08.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-95",
+    "file": "/anh/thanh-xuan/viet-duc-09.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-09.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-09.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-96",
+    "file": "/anh/thanh-xuan/viet-duc-10.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-10.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-10.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-97",
+    "file": "/anh/thanh-xuan/viet-duc-11.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-11.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-11.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-98",
+    "file": "/anh/thanh-xuan/viet-duc-12.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-12.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-12.webp",
+    "rong": 720,
+    "cao": 449,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-99",
+    "file": "/anh/thanh-xuan/viet-duc-22.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-22.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-22.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-100",
+    "file": "/anh/thanh-xuan/viet-duc-23.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-23.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-23.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-101",
+    "file": "/anh/thanh-xuan/viet-duc-24.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-24.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-24.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-102",
+    "file": "/anh/thanh-xuan/viet-duc-25.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-25.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-25.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-103",
+    "file": "/anh/thanh-xuan/viet-duc-26.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-26.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-26.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-104",
+    "file": "/anh/thanh-xuan/viet-duc-27.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-27.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-27.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-105",
+    "file": "/anh/thanh-xuan/viet-duc-28.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-28.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-28.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-106",
+    "file": "/anh/thanh-xuan/viet-duc-29.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-29.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-29.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-107",
+    "file": "/anh/thanh-xuan/viet-duc-30.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-30.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-30.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-108",
+    "file": "/anh/thanh-xuan/viet-duc-31.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-31.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-31.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-109",
+    "file": "/anh/thanh-xuan/viet-duc-32.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-32.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-32.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-110",
+    "file": "/anh/thanh-xuan/viet-duc-33.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-33.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-33.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-111",
+    "file": "/anh/thanh-xuan/viet-duc-34.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-34.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-34.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-112",
+    "file": "/anh/thanh-xuan/viet-duc-35.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-35.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-35.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-113",
+    "file": "/anh/thanh-xuan/viet-duc-36.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-36.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-36.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-114",
+    "file": "/anh/thanh-xuan/viet-duc-37.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-37.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-37.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-115",
+    "file": "/anh/thanh-xuan/viet-duc-38.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-38.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-38.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-116",
+    "file": "/anh/thanh-xuan/viet-duc-39.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-39.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-39.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-117",
+    "file": "/anh/thanh-xuan/viet-duc-40.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-40.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-40.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-118",
+    "file": "/anh/thanh-xuan/viet-duc-41.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-41.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-41.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-119",
+    "file": "/anh/thanh-xuan/viet-duc-42.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-42.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-42.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-120",
+    "file": "/anh/thanh-xuan/viet-duc-quyet-02.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-quyet-02.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-quyet-02.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-121",
+    "file": "/anh/thanh-xuan/viet-duc-quyet-03.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-quyet-03.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-quyet-03.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-122",
+    "file": "/anh/thanh-xuan/viet-duc-quyet-04.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-quyet-04.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-quyet-04.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-123",
+    "file": "/anh/thanh-xuan/viet-duc-quyet-05.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-quyet-05.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-quyet-05.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-124",
+    "file": "/anh/thanh-xuan/viet-duc-quyet-06.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-duc-quyet-06.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-duc-quyet-06.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-125",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-01.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-01.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-01.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-126",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-03.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-03.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-03.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-127",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-07.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-07.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-07.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-128",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-08.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-08.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-08.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-129",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-09.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-09.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-09.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-130",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-10.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-10.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-10.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-131",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-13.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-13.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-13.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-132",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-14.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-14.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-14.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-133",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-15.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-15.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-15.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-134",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-16.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-16.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-16.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-135",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-17.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-17.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-17.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-136",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-19.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-19.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-19.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-137",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-20.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-20.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-20.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-138",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-22.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-22.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-22.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-139",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-23.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-23.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-23.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-140",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-25.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-25.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-25.webp",
+    "rong": 639,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-141",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-28.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-28.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-28.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-142",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-31.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-31.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-31.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-143",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-32.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-32.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-32.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-144",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-33.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-33.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-33.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-145",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-34.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-34.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-34.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-146",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-35.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-35.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-35.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-147",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-36.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-36.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-36.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-148",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-37.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-37.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-37.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-149",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-38.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-38.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-38.webp",
+    "rong": 720,
+    "cao": 480,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-150",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-them-01.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-them-01.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-them-01.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-151",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-them-03.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-them-03.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-them-03.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-152",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-them-04.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-them-04.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-them-04.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-153",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-them-05.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-them-05.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-them-05.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-154",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-them-06.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-them-06.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-them-06.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-155",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-them-07.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-them-07.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-them-07.webp",
+    "rong": 720,
+    "cao": 405,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-156",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-them-08.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-them-08.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-them-08.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-157",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-them-09.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-them-09.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-them-09.webp",
+    "rong": 480,
+    "cao": 720,
+    "nhom": "thanh-xuan"
+  },
+  {
+    "id": "thanh-xuan-158",
+    "file": "/anh/thanh-xuan/viet-nam-ba-lan-them-b1.jpg",
+    "nho": "/anh-nho/thanh-xuan/viet-nam-ba-lan-them-b1.webp",
+    "vua": "/anh-vua/thanh-xuan/viet-nam-ba-lan-them-b1.webp",
+    "rong": 720,
+    "cao": 405,
     "nhom": "thanh-xuan"
   },
   {
@@ -1683,9 +3303,9 @@ export const danhSachAnh: AnhBoSuuTap[] = [
   },
   {
     "id": "truyen-thong-3",
-    "file": "/anh/truyen-thong/b3dd8bb030774307aff95c806f13a61d~tplv-photomode-image.jpeg",
-    "nho": "/anh-nho/truyen-thong/b3dd8bb030774307aff95c806f13a61d~tplv-photomode-image.webp",
-    "vua": "/anh-vua/truyen-thong/b3dd8bb030774307aff95c806f13a61d~tplv-photomode-image.webp",
+    "file": "/anh/truyen-thong/b3dd8bb030774307aff95c806f13a61d-tplv-photomode-image.jpeg",
+    "nho": "/anh-nho/truyen-thong/b3dd8bb030774307aff95c806f13a61d-tplv-photomode-image.webp",
+    "vua": "/anh-vua/truyen-thong/b3dd8bb030774307aff95c806f13a61d-tplv-photomode-image.webp",
     "rong": 480,
     "cao": 720,
     "nhom": "truyen-thong"

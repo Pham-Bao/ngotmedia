@@ -8,7 +8,7 @@ import {
   ViewChildren,
 } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { danhSachAnh } from '../du-lieu-anh';
+import { AnhBoSuuTap, danhSachAnh } from '../du-lieu-anh';
 
 interface DichVuNoiBat {
   ten: string;
@@ -16,11 +16,35 @@ interface DichVuNoiBat {
 }
 
 const SO_COT_TUONG = 5;
+const SO_ANH_TUONG = 60;
 
 // Tường ảnh và dải ảnh nổi bật đều cắt khung dọc 3:4 — ưu tiên ảnh dọc để không
 // bị cắt mất nhiều, rồi lấy rải đều qua cả danh sách để có đủ các nhóm.
 const anhDoc = danhSachAnh.filter((anh) => anh.cao > anh.rong);
 const nguonAnhDoc = anhDoc.length >= 10 ? anhDoc : danhSachAnh;
+
+// Các bộ ảnh mới nhất, nhận diện theo tiền tố tên file — được ưu tiên trên trang chủ.
+// Khi thêm bộ ảnh mới: đặt tên file theo một tiền tố riêng rồi bổ sung vào đây.
+const TIEN_TO_BO_MOI = ['viet-duc-', 'viet-nam-ba-lan-', 'greenfield-', 'cao-dang-', 'HAN01'];
+
+// Ảnh chọn tay cho mục "Một vài khoảnh khắc gần đây" (tên file trong public/anh/<nhom>/).
+const ANH_NOI_BAT_CHON = [
+  'viet-duc-04.jpg',
+  'viet-nam-ba-lan-27.jpg',
+  'greenfield-16.jpg',
+  'cao-dang-img9901.jpg',
+  'viet-duc-18.jpg',
+  'viet-nam-ba-lan-37.jpg',
+  'viet-duc-38.jpg',
+  'HAN01298.jpg',
+];
+
+function tenFile(anh: AnhBoSuuTap): string {
+  return decodeURIComponent(anh.file.slice(anh.file.lastIndexOf('/') + 1));
+}
+
+const laAnhMoi = (anh: AnhBoSuuTap) =>
+  TIEN_TO_BO_MOI.some((tienTo) => tenFile(anh).startsWith(tienTo));
 
 function layRaiDeu<T>(ds: T[], soLuong: number): T[] {
   if (ds.length <= soLuong) {
@@ -30,8 +54,53 @@ function layRaiDeu<T>(ds: T[], soLuong: number): T[] {
   return Array.from({ length: soLuong }, (_, i) => ds[Math.floor(i * buoc)]);
 }
 
+// Xen kẽ hai danh sách: cứ `nhip` ảnh của `a` thì chèn 1 ảnh của `b`.
+function xenKe<T>(a: T[], b: T[], nhip: number): T[] {
+  const ketQua: T[] = [];
+  let j = 0;
+  a.forEach((x, i) => {
+    ketQua.push(x);
+    if ((i + 1) % nhip === 0 && j < b.length) {
+      ketQua.push(b[j++]);
+    }
+  });
+  return ketQua.concat(b.slice(j));
+}
+
+// Tường ảnh: khoảng 2/3 là ảnh từ các bộ mới, phần còn lại lấy từ ảnh cũ để giữ đủ phong cách.
+function chonAnhChoTuong(soLuong: number): AnhBoSuuTap[] {
+  const docMoi = nguonAnhDoc.filter(laAnhMoi);
+  const docCu = nguonAnhDoc.filter((anh) => !laAnhMoi(anh));
+  const soMoi = Math.min(docMoi.length, Math.round((soLuong * 2) / 3));
+  const moi = layRaiDeu(docMoi, soMoi);
+  const cu = layRaiDeu(docCu, soLuong - moi.length);
+  return xenKe(moi, cu, 2);
+}
+
+function chonAnhNoiBat(): AnhBoSuuTap[] {
+  const daChon = ANH_NOI_BAT_CHON.map((ten) =>
+    danhSachAnh.find((anh) => tenFile(anh) === ten),
+  ).filter((anh): anh is AnhBoSuuTap => !!anh);
+  return daChon.length >= 4 ? daChon : layRaiDeu(nguonAnhDoc.slice(3), 8);
+}
+
+function ucln(a: number, b: number): number {
+  return b === 0 ? a : ucln(b, a % b);
+}
+
+// Ảnh chụp liền nhau thường gần giống nhau — đảo thứ tự theo một bước nhảy nguyên tố
+// cùng nhau với độ dài danh sách để các ảnh cạnh nhau trên tường đến từ những chỗ xa nhau.
+function daoThuTu<T>(ds: T[]): T[] {
+  const n = ds.length;
+  let buoc = Math.max(1, Math.round(n * 0.38));
+  while (n > 1 && ucln(buoc, n) !== 1) {
+    buoc++;
+  }
+  return ds.map((_, i) => ds[(i * buoc) % n]);
+}
+
 function chiaCotTuongAnh(): string[][] {
-  const anhChoTuong = layRaiDeu(nguonAnhDoc, 30);
+  const anhChoTuong = daoThuTu(chonAnhChoTuong(SO_ANH_TUONG));
   const cot: string[][] = Array.from({ length: SO_COT_TUONG }, () => []);
   anhChoTuong.forEach((anh, i) => cot[i % SO_COT_TUONG].push(anh.nho));
   return cot;
@@ -57,7 +126,7 @@ export class TrangChu implements AfterViewInit, OnDestroy {
   protected readonly cotTuongAnh = chiaCotTuongAnh();
   protected readonly tongSoAnh = danhSachAnh.length;
 
-  protected readonly anhNoiBat = layRaiDeu(nguonAnhDoc.slice(3), 8);
+  protected readonly anhNoiBat = chonAnhNoiBat();
 
   protected readonly dichVuNoiBat: DichVuNoiBat[] = [
     { ten: 'Chân dung cá nhân', moTa: 'Tôn dáng và cá tính riêng của bạn.' },
